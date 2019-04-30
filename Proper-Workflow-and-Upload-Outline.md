@@ -20,11 +20,11 @@ The code section `./` is signing that it appears on the folder above it in the l
     - ./Monster
     - ./Transmitter BEEPER
 * Audio Files
-    - Ambience
-    - Monster Sounds
-    - Music
-    - Player Sounds
-    - Environmental Sounds (Player interactions)
+    - ./Ambience
+    - ./Monster Sounds
+    - ./Music
+    - ./Player Sounds
+    - ./Environmental Sounds (Player interactions)
 * Documentation
 * Player Character
 * Props
