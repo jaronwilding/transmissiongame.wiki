@@ -19,8 +19,11 @@ The code section `./` is signing that it appears on the folder above it in the l
     - ./Facility [Game World]
        - name_##-##-##_user.jpg
        - name_##-##-##_user.psd
+       - logs.txt `for feedback, choosing from multiple iterations, and any fixes. Please update as you go with a changelog.`
     - ./Monster
+       - `Please follow the above format.`
     - ./Transmitter BEEPER
+       - `Please follow the above format.`
 * Audio Files
     - ./Ambience
     - ./Monster Sounds
