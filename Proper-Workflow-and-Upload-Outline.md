@@ -26,6 +26,10 @@ The code section `./` is signing that it appears on the folder above it in the l
     - ./Player Sounds
     - ./Environmental Sounds (Player interactions)
 * Documentation
+   - ./Minutes from Meetings
+   - ./PDF workflows \ Art dumps
+   - ./Story
+      - logs_NameofLog_v##-##-##.pdf or word
 * Player Character
 * Props
 
