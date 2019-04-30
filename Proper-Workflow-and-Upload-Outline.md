@@ -5,7 +5,7 @@ There are links at the bottom of the page to both YouTube and Udemy courses (the
 ***
 
 
-Nalini Kanta Jena courses:  
+**Nalini Kanta Jena courses:  **
 
 `https://www.udemy.com/weapon-modeling-texturing-for-game-complete-pipeline/`  
 
