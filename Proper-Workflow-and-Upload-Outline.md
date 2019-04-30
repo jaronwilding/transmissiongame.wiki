@@ -10,14 +10,19 @@ There are links at the bottom of the page to both YouTube and Udemy courses (the
 
 The Art Repo should be properly named, and ready for importing straight into Unity. You can help me greatly by even making prefabs that are dragged and dropped into the scene ready to go.
 
-`./TransmissionArt` <- This is now signed as the home "./" folder.
+`./TransmissionArt` This is the home.  
+The code section `./` is signing that it appears on the folder above it in the list (or the highest part of that list). Typically used for Linux it aids us to know that there are folders above it.
 
-`./Art Concepts    
-    ./Facility [Game World]    
-.\--\Audio Files  
-.\--\Documentation  
-.\--\Player Character  
-.\--\Props  `
+**./TransmissionArt**
+
+* ./Art Concepts
+    - ./Facility [Game World]
+    - ./Monster
+    - ./Transmitter BEEPER
+* ./Audio Files
+* ./Documentation
+* ./Player Character
+* ./Props
 
 ***
 
