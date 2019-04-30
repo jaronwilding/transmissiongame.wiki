@@ -64,6 +64,22 @@ Please model using metres inside of Maya. If you don't know how to do this, a vi
 `Windows -> Settings\Preferences -> Preferences`  
 `Settings -> Working Units -> Linear -> "meter"`
 
+To export, select your mesh, and go:  
+`File -> Export Selection`  
+When the file dialog shows up, select the type as a `FBX Export`  
+
+Then in your options on the right side of the dialog, scroll down to 
+`File Type Specific Options -> Advanced Options -> Units`
+Uncheck `Automatic` and manually set the `File units converted to` to `Centimeters`
+
+Finally, save out using the correct formatting.
+
+To import into Unity for testing, in Unity right click and `Import New Asset` then select your fbx file.  
+Place it into the scene (any scene, the sample scene is fine), and make sure that the scale is set to `1x1x1`.  
+
+-TO BE ADDED-  
+Add tutorial on making prefabs.
+
 
 ***
 
