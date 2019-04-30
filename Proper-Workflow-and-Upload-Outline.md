@@ -17,6 +17,8 @@ The code section `./` is signing that it appears on the folder above it in the l
 
 * Art Concepts
     - ./Facility [Game World]
+       - name_##-##-##_user.jpg
+       - name_##-##-##_user.psd
     - ./Monster
     - ./Transmitter BEEPER
 * Audio Files
