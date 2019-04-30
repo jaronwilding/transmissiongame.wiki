@@ -15,14 +15,19 @@ The code section `./` is signing that it appears on the folder above it in the l
 
 **./TransmissionArt**
 
-* ./Art Concepts
+* Art Concepts
     - ./Facility [Game World]
     - ./Monster
     - ./Transmitter BEEPER
-* ./Audio Files
-* ./Documentation
-* ./Player Character
-* ./Props
+* Audio Files
+    - Ambience
+    - Monster Sounds
+    - Music
+    - Player Sounds
+    - Environmental Sounds (Player interactions)
+* Documentation
+* Player Character
+* Props
 
 ***
 
