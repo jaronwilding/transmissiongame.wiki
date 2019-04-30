@@ -26,10 +26,11 @@ The code section `./` is signing that it appears on the folder above it in the l
        - `Please follow the above format.`
 * Audio Files
     - ./Ambience
-       - raw_SOUNDFX.wav
-       - edit_SOUNDFX_##-##-##_user.wav
-       - ./Project Files
-           - `Place any project files here please.`
+       - ./Area for sound
+          - raw_SOUNDFX.wav
+          - edit_SOUNDFX_##-##-##_user.wav
+          - ./Project Files
+             - `Place any project files here please.`
     - ./Monster Sounds
        - `Please follow the above format.`
     - ./Music
@@ -38,10 +39,12 @@ The code section `./` is signing that it appears on the folder above it in the l
     - ./Environmental Sounds (Player interactions)
 * Documentation
    - ./Minutes from Meetings
-   - ./PDF workflows \ Art dumps
+      - m_##-##-## `PDF or Word documentation`
+   - ./PDF workflows | Art dumps
+      - wkf_Subject_##-##-##_user `PDF or Word documentation`
    - ./Story
-      - lg_NameofLog_##-##-##_user - PDF or Word documentation
-      - FullStory - PDF or Word documentation
+      - lg_NameofLog_##-##-##_user `PDF or Word documentation`
+      - FullStory `PDF or Word documentation`
 * Player Character
 * Props
 
