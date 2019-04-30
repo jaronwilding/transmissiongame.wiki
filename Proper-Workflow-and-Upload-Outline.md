@@ -15,7 +15,7 @@ The code section `./` is signing that it appears on the folder above it in the l
 
 **./TransmissionArt**
 
-* Art Concepts
+* Art Concepts 
     - ./Facility [Game World]
        - name_##-##-##_user.jpg
        - name_##-##-##_user.psd
@@ -26,8 +26,14 @@ The code section `./` is signing that it appears on the folder above it in the l
        - `Please follow the above format.`
 * Audio Files
     - ./Ambience
+       - raw_SOUNDFX.wav
+       - edit_SOUNDFX_##-##-##_user.wav
+       - ./Project Files
+           - `Place any project files here please.`
     - ./Monster Sounds
+       - `Please follow the above format.`
     - ./Music
+       - `Please follow the above format.`
     - ./Player Sounds
     - ./Environmental Sounds (Player interactions)
 * Documentation
