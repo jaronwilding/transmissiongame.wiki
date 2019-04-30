@@ -1,11 +1,26 @@
-There are links at the bottom of the page to both YouTube and Udemy courses (they will cost you about $15, but I do both recommend, and can lend you for free - members only) that outline proper workflows to creating a model and bringing it into Unity.
+**
 
+There are links at the bottom of the page to both YouTube and Udemy courses (they will cost you about $15, but I do both recommend, and can lend you for free - members only) that outline proper workflows to creating a model and bringing it into Unity.
 
 
 ***
 
 
-**Nalini Kanta Jena courses:  **
+## Art Repo Outline
+
+The Art Repo should be properly named, and ready for importing straight into Unity. You can help me greatly by even making prefabs that are dragged and dropped into the scene ready to go.
+
+***
+
+## Workflow
+
+
+
+***
+
+## Extra Resources
+
+**Nalini Kanta Jena courses:**  
 
 `https://www.udemy.com/weapon-modeling-texturing-for-game-complete-pipeline/`  
 
