@@ -10,14 +10,14 @@ There are links at the bottom of the page to both YouTube and Udemy courses (the
 
 The Art Repo should be properly named, and ready for importing straight into Unity. You can help me greatly by even making prefabs that are dragged and dropped into the scene ready to go.
 
-./TransmissionArt  <- This is now signed as the home "./" folder.
+`./TransmissionArt` <- This is now signed as the home "./" folder.
 
-./--/Art Concepts  
-./--/--/Facility [Game World]  
+`./Art Concepts    
+    ./Facility [Game World]    
 .\--\Audio Files  
 .\--\Documentation  
 .\--\Player Character  
-.\--\Props  
+.\--\Props  `
 
 ***
 
