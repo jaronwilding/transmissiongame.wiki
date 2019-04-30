@@ -29,7 +29,8 @@ The code section `./` is signing that it appears on the folder above it in the l
    - ./Minutes from Meetings
    - ./PDF workflows \ Art dumps
    - ./Story
-      - logs_NameofLog_v##-##-##.pdf or word
+      - lg_NameofLog_##-##-##_user - PDF or Word documentation
+      - FullStory - PDF or Word documentation
 * Player Character
 * Props
 
