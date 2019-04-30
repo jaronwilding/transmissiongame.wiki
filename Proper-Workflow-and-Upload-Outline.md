@@ -24,7 +24,8 @@ The code section `./` is signing that it appears on the folder above it in the l
        - `Please follow the above format.`
     - ./Transmitter BEEPER
        - `Please follow the above format.`
-* Audio Files
+
+* **Audio Files**
     - ./Ambience
        - ./Area for sound
           - raw_SOUNDFX.wav
@@ -37,7 +38,8 @@ The code section `./` is signing that it appears on the folder above it in the l
        - `Please follow the above format.`
     - ./Player Sounds
     - ./Environmental Sounds (Player interactions)
-* Documentation
+
+* **Documentation**
    - ./Minutes from Meetings
       - m_##-##-## `PDF or Word documentation`
    - ./PDF workflows | Art dumps
@@ -45,14 +47,23 @@ The code section `./` is signing that it appears on the folder above it in the l
    - ./Story
       - lg_NameofLog_##-##-##_user `PDF or Word documentation`
       - FullStory `PDF or Word documentation`
-* Player Character
-* Props
+
+* **Player Character**
+
+* **Props**
 
 ***
 
 ## Workflow
 
 Start by gathering reference
+
+**Maya to Unity scaling:**  
+Please model using metres inside of Maya. If you don't know how to do this, a video will be added shortly, but here is a general rundown.  
+
+`Windows -> Settings\Preferences -> Preferences`  
+`Settings -> Working Units -> Linear -> "meter"`
+
 
 ***
 
