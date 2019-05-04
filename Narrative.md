@@ -13,7 +13,7 @@ Kyle: Repair Tech, our main character.
 25 years old and grew up in biodome 323, Clearance level is only level 2 because of his job. Technical skills are impressive and he was on track to be on the science teams but failed the last exam by only a small margin.
 
 Oversite: Science, Unknown.
-Has maintained full control over the human population since the fall of Biodome 549 in the year 2093. With Oversite in control, crops have always yielded great result, populations have said to constantly the same and progress has been achieved with the final solution. 
+Has maintained full control over the human population since the fall of Biodome 549 in the year 2093. With Oversite in control, crops have always yielded a great result. The population has said to have constantly stayed same not including new wanders and progress has been achieved with the final solution. 
 
 
 
