@@ -2,7 +2,7 @@ The year is 2131 and global warming has completed decimated the world and most o
 
 A council of the brightest and best has full oversite over everyone. They continue to funnel resources into the final solution but due to concerns of others of the scientific community they also have ten facilities that are working on the backup plans in case the final solution fails.
 
-Snow and the frozen tundra makes the perfect barrier for protecting these places from any would be radical group, so information about what is happening at these other facilities is kept secret.
+Snow and the frozen tundra make for the perfect barrier for protecting these places from any would be radical group, even so, information about what is happening at these other facilities is still kept secret.
 
 Kyle, a repair technician is on route to Station 07 to repair its communication dish as it has been knocked out of alinement and the realignment panel has been damaged by hail. Doing this work is critical so oversite can stay informed but also so that morale is kept high, being isolated without communication the biodomes has been known to slow progress.
 
