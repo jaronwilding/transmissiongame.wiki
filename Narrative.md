@@ -1,11 +1,19 @@
-The year is 2131 and global warming has completed decimated the world and most of its species. The worlds population exist primarily in bio-domes and research facilities scattered throughout the globe. Majority of the world scientist are working on the final solution.
+The year is 2131 and global warming has completed decimated the world and most of its species. The world's population exist primarily in bio-domes and research facilities scattered throughout the globe. Majority of the world scientist are working on the final solution.
 
-A council has full over site over everything and has also got ten facilities, that are working on the back up plans in case the final solution doesn't work.
+A council of the brightest and best has full oversite over everyone. They continue to funnel resources into the final solution but due to concerns of others of the scientific community they also have ten facilities that are working on the backup plans in case the final solution fails.
 
-You are a driver that delivers to these outposts but do not have clearance to any information that is happening on the back up plan.
+Snow and the frozen tundra makes the perfect barrier for protecting these places from any would be radical group, so information about what is happening at these other facilities is kept secret.
 
-Station 07 has had a communications break down as reported by the last driver but everything else is still functional according to the last driver that did the run. The reason i am going out is to get communications sorted outside the facility so over site can be fully informed.
+Kyle, a repair technician is on route to Station 07 to repair its communication dish as it has been knocked out of alinement and the realignment panel has been damaged by hail. Doing this work is critical so oversite can stay informed but also so that morale is kept high, being isolated without communication the biodomes has been known to slow progress.
 
-Driver, our main character.
-25 years old and grew up in Bio Dome 323, Clearance level is only level 2 because of his job. Technical skills are top notch but was not smart enough to join the science teams.
+The breakdown was reported by the standard delivery drivers that visit these facilities to deliver resources and vital information that can not be sent over the satellites. It has only been a week since they went offline as reported by the driver but everything else was running smoothly, Oversite loved the results of the last package so they are eager to continue to see the progress, at least that's the rumour. 
+
+
+Kyle: Repair Tech, our main character.
+25 years old and grew up in biodome 323, Clearance level is only level 2 because of his job. Technical skills are impressive and he was on track to be on the science teams but failed the last exam by only a small margin.
+
+Oversite: Science, Unknown.
+Has maintained full control over the human population since the fall of Biodome 549 in the year 2093. With Oversite in control, crops have always yielded great result, populations have said to constantly the same and progress has been achieved with the final solution. 
+
+
 
