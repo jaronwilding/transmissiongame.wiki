@@ -9,8 +9,8 @@ The code section `./` is signing that it appears on the folder above it in the l
 
 * Art Concepts 
     - ./Facility [Game World]
-       - name_##-##-##_user.jpg
-       - name_##-##-##_user.psd
+       - name.##-##-##.user.jpg
+       - name.##-##-##.user.psd
        - logs.txt `for feedback, choosing from multiple iterations, and any fixes. Please update as you go with a changelog.`
     - ./Monster
        - `Please follow the above format.`
@@ -20,8 +20,8 @@ The code section `./` is signing that it appears on the folder above it in the l
 * **Audio Files**
     - ./Ambience
        - ./Area for sound
-          - raw_SOUNDFX.wav
-          - edit_SOUNDFX_##-##-##_user.wav
+          - raw.SOUNDFX.wav
+          - edit.SOUNDFX.##-##-##.user.wav
           - ./Project Files
              - `Place any project files here please.`
     - ./Monster Sounds
@@ -35,9 +35,9 @@ The code section `./` is signing that it appears on the folder above it in the l
    - ./Minutes from Meetings
       - m_##-##-## `PDF or Word documentation`
    - ./PDF workflows | Art dumps
-      - wkf_Subject_##-##-##_user `PDF or Word documentation`
+      - wkf.Subject.##-##-##.user `PDF or Word documentation`
    - ./Story
-      - lg_NameofLog_##-##-##_user `PDF or Word documentation`
+      - lg.NameofLog.##-##-##.user `PDF or Word documentation`
       - FullStory `PDF or Word documentation`
 
 * **Player Character**
