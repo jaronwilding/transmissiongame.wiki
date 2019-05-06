@@ -4,7 +4,7 @@ A council of the brightest and best has full oversite over everyone. They contin
 
 Snow and the frozen tundra make for the perfect barrier for protecting these places from any would be radical group, even so, information about what is happening at these other facilities is still kept secret.
 
-Kyle, a repair technician is on route to Station 07 to repair its communication dish as it has been knocked out of alinement and the realignment panel has been damaged by hail. Doing this work is critical so oversite can stay informed but also so that morale is kept high, being isolated without communication the biodomes has been known to slow progress.
+Kyle, a delivery specialist is on route to Station 07 to repair its communication dish as it has been knocked out of alinement and the realignment panel has been damaged by hail. Doing this work is critical so oversite can stay informed but also so that morale is kept high, being isolated without communication the biodomes has been known to slow progress.
 
 The breakdown was reported by the standard delivery drivers that visit these facilities to deliver resources and vital information that can not be sent over the satellites. It has only been a week since they went offline as reported by the driver but everything else was running smoothly, Oversite loved the results of the last package so they are eager to continue to see the progress, at least that's the rumour. 
 
