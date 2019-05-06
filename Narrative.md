@@ -4,15 +4,15 @@ A council of the brightest and best has full oversite over everyone. They contin
 
 Snow and the frozen tundra make for the perfect barrier for protecting these places from any would be radical group, even so, information about what is happening at these other facilities is still kept secret.
 
-Kyle, a delivery specialist is on route to Station 07 to repair its communication dish as it has been knocked out of alinement and the realignment panel has been damaged by hail. Doing this work is critical so oversite can stay informed but also so that morale is kept high, being isolated without communication the biodomes has been known to slow progress.
+Kyle, a delivery specialist is on route to Station 07 locate in Vanautu to repair its communication dish as it has been knocked out of alinement and the realignment panel has been damaged by hail. Doing this work is critical so oversite can stay informed but also so that morale is kept high, being isolated without communication the biodomes has been known to slow progress.
 
 The breakdown was reported by the standard delivery drivers that visit these facilities to deliver resources and vital information that can not be sent over the satellites. It has only been a week since they went offline as reported by the driver but everything else was running smoothly, Oversite loved the results of the last package so they are eager to continue to see the progress, at least that's the rumour. 
 
 
-Kyle: Repair Tech, our main character.
-25 years old and grew up in biodome 323, Clearance level is only level 2 because of his job. Technical skills are impressive and he was on track to be on the science teams but failed the last exam by only a small margin.
+Kyle: Delivery person, our main character.
+25 years old and grew up in biodome 323, Clearance level is only level 1 because of his job. Technical skills are impressive and he was on track to be on the science teams but failed the last exam by only a small margin.
 
-Oversite: Science, Unknown.
+Contact: Science, Unknown.
 Has maintained full control over the human population since the fall of Biodome 549 in the year 2093. With Oversite in control, crops have always yielded a great result. The population has said to have constantly stayed same not including new wanders and progress has been achieved with the final solution. 
 
 
