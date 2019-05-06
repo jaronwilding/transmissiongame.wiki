@@ -53,14 +53,14 @@ The code section `./` is signing that it appears on the folder above it in the l
           - ./ZBrush
              - propname.user.sculpt.00##.zpr
       - ./01 - Model Exported
-             - propname.lo.00##.fbx
-             - propname.hi.00##.fbx
+          - propname.lo.00##.fbx
+          - propname.hi.00##.fbx
       - ./02 - Textures
-             - propname.diffuse.tga
-             - propname.normal.tga
-             - propname.ao.tga
-             - propname.metallic.tga (or propname.spec.tga)
-             - propname.emmission.tga
+          - propname.diffuse.tga
+          - propname.normal.tga
+          - propname.ao.tga
+          - propname.metallic.tga (or propname.spec.tga)
+          - propname.emmission.tga
 
 ***
 
