@@ -68,6 +68,12 @@ The code section `./` is signing that it appears on the folder above it in the l
 
 Start by gathering reference
 
+**Correct Modelling**
+
+Please model using Metres. For scale reference, add a capsule or a box, with a height of 2. This is the height of the character in-game.
+
+Please make sure to have the model at the base of the grid, with the pivot at the middle-bottom of the model. If using multiple models, place them inside a group, and freeze all the transforms separately so no scaling or transforming issues occur when exporting.
+
 **Maya to Unity scaling:**  
 Please model using metres inside of Maya. If you don't know how to do this, a video will be added shortly, but here is a general rundown.  
 
