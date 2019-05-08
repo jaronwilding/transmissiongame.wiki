@@ -19,9 +19,13 @@ Contact: Science, Unknown.
 Has maintained full control over the human population since the fall of Bio dome 549 in the year 2093. With Oversight in control, crops have always yielded a great result. The population has said to have constantly stayed same not including new wanders and progress has been achieved with the final solution. 
 
 Station 07 Crew: Scientist, Security and Technician.
+
 Each station has a varied amount of crew each with different levels of access to the facility. 
+
 Most scientists are working towards the facilities designated mission which is gene splicing. 
+
 Security maintain the safety of the facility but also double as cleaners since the frozen tundra does most of the work. 
+
 Technicians fix job is just to fix anything that breaks which with the cold happens a lot. The power fluctuation have become a big issue too  
 
 
