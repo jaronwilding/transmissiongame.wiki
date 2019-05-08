@@ -12,11 +12,18 @@ During your trip to Station 07 you to crashing a Kilometre out, you pass out jus
 
 Next thing you know, you are waking up in a room with a sore head and only the emergency lights on.
 
-Kyle: Delivery person, our main character.
+Kyle: Delivery person, and our main character.
 25 years old and grew up in bio dome 323, Clearance level is only level 1 because of his job. Technical skills are impressive and he was on track to be on the science teams but failed the last exam by only a small margin.
 
 Contact: Science, Unknown.
 Has maintained full control over the human population since the fall of Bio dome 549 in the year 2093. With Oversight in control, crops have always yielded a great result. The population has said to have constantly stayed same not including new wanders and progress has been achieved with the final solution. 
+
+Station 07 Crew: Scientist, Security and Technician.
+Each station has a varied amount of crew each with different levels of access to the facility. 
+Most scientists are working towards the facilities designated mission which is gene splicing. 
+Security maintain the safety of the facility but also double as cleaners since the frozen tundra does most of the work. 
+Technicians fix job is just to fix anything that breaks which with the cold happens a lot. The power fluctuation have become a big issue too  
+
 
 
 
