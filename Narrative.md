@@ -24,9 +24,9 @@ Each station has a varied amount of crew each with different levels of access to
 
 Most scientists are working towards the facilities designated mission which is gene splicing. 
 
-Security maintain the safety of the facility but also double as cleaners since the frozen tundra does most of the work. 
+Security maintains the safety of the facility but also double as cleaners since the frozen tundra does most of the work. 
 
-Technicians fix job is just to fix anything that breaks which with the cold happens a lot. The power fluctuation have become a big issue too  
+Technicians job is to fix anything that breaks which with the cold happens a lot. The power fluctuations have become a big issue for them.
 
 
 
