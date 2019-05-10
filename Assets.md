@@ -1,4 +1,4 @@
-Asset List:
+****Asset List:****
 Dormitory(First area)
 Bunks, Wall, Wall Lamp, Aircon Vents, Bedside Table, Shelves, Lockers, Vase, Speaker, Box, Door Lock System, Photo/Picture Frames, Doors for Dorms, Ceiling Lighting, Plants, Hanging, Clothing, Powerpoints, Light Switches, Ipad Charging Station, Couch, Waiting Chairs, Table, Wall Caps
 Audio Log
