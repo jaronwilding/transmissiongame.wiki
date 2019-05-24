@@ -96,6 +96,11 @@ Place it into the scene (any scene, the sample scene is fine), and make sure tha
 -TO BE ADDED-  
 Add tutorial on making prefabs.
 
+**Working on Unity**
+
+Anyone deciding to work in unity to create scripts or import assets must work on a scene within their own folder as to not modify other peoples work and interrupt workflow.
+
+Level Builds must be blocked out in Unity with pro-builder and will remain in that form till the level has been confirmed it will not be changing.
 
 ***
 
