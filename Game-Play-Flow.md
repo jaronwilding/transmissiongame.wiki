@@ -7,5 +7,5 @@ Working on our three pillars, having a scary, stressful experience, in a dark wo
 Gameplay will then follow the flow chart provided.
 
 [Game Play FlowChart]
-![](https://i.ibb.co/Dtq1kzJ/Edit.jpg)
+https://i.ibb.co/Dtq1kzJ/Edit.jpg
 
