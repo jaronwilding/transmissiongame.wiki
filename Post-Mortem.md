@@ -9,7 +9,7 @@
 * Group Communication 
 * Leads position communications
 * Bad team turnouts for class
-* Scrims are not the best method
+* Scrums are not the best method
 * No Focus pipeline (Priority Next Semester)
 
 **Changes**
