@@ -99,6 +99,8 @@ Add tutorial on making prefabs.
 **Working on Unity**
 
 Anyone deciding to work in unity to create scripts or import assets must work on a scene within their own folder as to not modify other peoples work and interrupt workflow.
+EG assets/scene/prototypes/B_R_TestingRooms 
+This way we will not overlap
 
 Level Builds must be blocked out in Unity with pro-builder and will remain in that form till the level has been confirmed it will not be changing.
 
