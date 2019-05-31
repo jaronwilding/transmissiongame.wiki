@@ -3,6 +3,7 @@ The ultimate goal is to reduce confusion and arguments that will not lead to sol
 I've broken it up into sections based on what's being discussed.
 
 Leads --> Your role is to discuss and take notes on your discussion. Come to creative solutions to problems. Finalise documentation and communicate this with the rest of the team
+
 Reviewers --> Your role is to take notes, and at the end of the discussion question the leads, point out problems you can forsee. Review final notes.
 
 
