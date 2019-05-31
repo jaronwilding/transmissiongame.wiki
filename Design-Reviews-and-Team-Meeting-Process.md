@@ -8,21 +8,35 @@ Reviewers --> Your role is to take notes, and at the end of the discussion quest
 
 
 DESIGN (Level, Character, Narrative, and Sound)
+
 Leads: Dylan and Jeremy
+
 Reviewer: Byron
 
+
 MECHANICS (Design and Implementation)
+
 Leads: Dylan and Jeremy
+
 Reviewer: Jaron
 
+
 ART (Environment, Character, and Props)
+
 Leads: Jess and Jeremy
+
 Reviewer: Dylan
+
 
 UNITY (Implementing systems, workflows, and tools)
+
 Leads: Byron and Jaron
+
 Reviewer: Dylan
 
+
 SCRIPTS
+
 Leads: Jaron and Byron
+
 Reviewer: Dylan
